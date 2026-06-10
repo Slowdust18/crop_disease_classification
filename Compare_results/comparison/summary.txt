@@ -1,0 +1,39 @@
+
+MODEL COMPARISON SUMMARY
+========================
+
+Overall Performance:
+--------------------
+PyTorch Accuracy: 32.17%
+TensorFlow Accuracy: 94.07%
+Difference: 61.90%
+
+F1 Scores:
+----------
+PyTorch Macro F1: 0.1668
+TensorFlow Macro F1: 0.9225
+
+Model Efficiency:
+-----------------
+PyTorch Size: 10.78 MB
+TensorFlow Size: 32.56 MB
+
+PyTorch Parameters: 2.81M
+TensorFlow Parameters: 2.82M
+
+Inference Speed:
+----------------
+PyTorch: 147.53 ± 19.08 ms
+TensorFlow: 54.17 ± 5.69 ms
+
+Per-Crop Performance (PyTorch):
+-------------------------------
+blackgram: 42.11%
+cotton: 17.58%
+soyabean: 3.33%
+
+Per-Crop Performance (TensorFlow):
+-----------------------------------
+cotton: 96.16%
+blackgram: 94.39%
+soyabean: 87.14%

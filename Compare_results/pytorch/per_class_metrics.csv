@@ -1,0 +1,34 @@
+Class,Precision,Recall,F1-Score,Support
+blackgram_Cercospora leaf spot,0.0,0.0,0.0,191
+blackgram_Insect,0.015384615384615385,0.015706806282722512,0.015544041450777202,191
+blackgram_anthracnose,0.005025125628140704,0.005235602094240838,0.005128205128205128,191
+blackgram_healthy,0.0,0.0,0.0,191
+blackgram_leaf crinckle,0.949748743718593,0.9895287958115183,0.9692307692307692,191
+blackgram_powdery mildew,0.994535519125683,0.9528795811518325,0.9732620320855615,191
+blackgram_yellow mosaic,0.9690721649484536,0.9842931937172775,0.9766233766233766,191
+cotton_Bacterial Blight,1.0,0.9777777777777777,0.9887640449438202,45
+cotton_Curl Virus,0.9772727272727273,0.9555555555555556,0.9662921348314607,45
+cotton_Healthy Leaf,0.0,0.0,0.0,45
+cotton_Herbicide Growth Damage,0.0,0.0,0.0,45
+cotton_Leaf Hopper Jassids,0.0,0.0,0.0,45
+cotton_Leaf Redding,0.0,0.0,0.0,45
+cotton_Leaf Variegation,0.0,0.0,0.0,45
+cotton_curl_stage1+curl_stage2+sooty,0.0,0.0,0.0,45
+cotton_curl_stage1+sooty,0.0,0.0,0.0,45
+cotton_curl_stage2,0.0,0.0,0.0,45
+cotton_curl_stage2+sooty,0.0,0.0,0.0,45
+soyabean_Bacterial Pustule,0.7777777777777778,0.5,0.6086956521739131,14
+soyabean_Frogeye Leaf Spot,0.0,0.0,0.0,14
+soyabean_Healty,0.0,0.0,0.0,14
+soyabean_Mossaic Virus,0.0,0.0,0.0,14
+soyabean_Rust,0.0,0.0,0.0,14
+soyabean_Southern blight,0.0,0.0,0.0,14
+soyabean_Sudden Death Syndrone,0.0,0.0,0.0,14
+soyabean_Target Leaf Spot,0.0,0.0,0.0,14
+soyabean_Yellow Mosaic,0.0,0.0,0.0,14
+soyabean_bacterial_blight,0.0,0.0,0.0,14
+soyabean_brown_spot,0.0,0.0,0.0,14
+soyabean_crestamento,0.0,0.0,0.0,14
+soyabean_ferrugen,0.0,0.0,0.0,14
+soyabean_powdery_mildew,0.0,0.0,0.0,14
+soyabean_septoria,0.0,0.0,0.0,14

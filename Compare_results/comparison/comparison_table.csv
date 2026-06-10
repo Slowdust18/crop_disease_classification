@@ -1,0 +1,7 @@
+Metric,PyTorch,TensorFlow,Winner
+Top-1 Accuracy (%),32.17,94.07,TensorFlow
+Macro F1,0.1668,0.9225,TensorFlow
+Micro F1,0.3217,0.9407,TensorFlow
+Model Size (MB),10.78,32.56,PyTorch
+Parameters (M),2.81,2.82,TensorFlow
+Inference Time (ms),147.53 ± 19.08,54.17 ± 5.69,PyTorch

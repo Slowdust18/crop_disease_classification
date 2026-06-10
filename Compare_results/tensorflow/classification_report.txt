@@ -1,0 +1,42 @@
+TensorFlow Classification Report
+==================================================
+
+                                      precision    recall  f1-score   support
+
+      blackgram_Cercospora leaf spot       0.89      0.98      0.94       191
+                    blackgram_Insect       0.98      0.95      0.96       191
+               blackgram_anthracnose       0.95      0.95      0.95       191
+                   blackgram_healthy       0.95      0.82      0.88       191
+             blackgram_leaf crinckle       0.90      0.98      0.94       191
+            blackgram_powdery mildew       0.93      0.97      0.95       191
+             blackgram_yellow mosaic       0.97      0.95      0.96       191
+             cotton_Bacterial Blight       0.98      0.96      0.97        45
+                   cotton_Curl Virus       0.95      0.91      0.93        45
+                 cotton_Healthy Leaf       0.94      0.98      0.96        45
+      cotton_Herbicide Growth Damage       1.00      0.98      0.99        45
+          cotton_Leaf Hopper Jassids       0.95      0.91      0.93        45
+                 cotton_Leaf Redding       0.98      0.96      0.97        45
+             cotton_Leaf Variegation       1.00      1.00      1.00        45
+cotton_curl_stage1+curl_stage2+sooty       0.90      1.00      0.95        45
+            cotton_curl_stage1+sooty       0.95      0.89      0.92        45
+                  cotton_curl_stage2       1.00      1.00      1.00        45
+            cotton_curl_stage2+sooty       0.98      1.00      0.99        45
+          soyabean_Bacterial Pustule       0.75      0.64      0.69        14
+          soyabean_Frogeye Leaf Spot       0.69      0.79      0.73        14
+                     soyabean_Healty       0.93      0.93      0.93        14
+              soyabean_Mossaic Virus       0.93      1.00      0.97        14
+                       soyabean_Rust       0.91      0.71      0.80        14
+            soyabean_Southern blight       0.92      0.86      0.89        14
+      soyabean_Sudden Death Syndrone       0.88      1.00      0.93        14
+           soyabean_Target Leaf Spot       1.00      0.57      0.73        14
+              soyabean_Yellow Mosaic       0.83      0.71      0.77        14
+           soyabean_bacterial_blight       1.00      1.00      1.00        14
+                 soyabean_brown_spot       1.00      1.00      1.00        14
+                soyabean_crestamento       1.00      1.00      1.00        14
+                   soyabean_ferrugen       1.00      0.86      0.92        14
+             soyabean_powdery_mildew       0.82      1.00      0.90        14
+                   soyabean_septoria       1.00      1.00      1.00        14
+
+                            accuracy                           0.94      2042
+                           macro avg       0.94      0.92      0.92      2042
+                        weighted avg       0.94      0.94      0.94      2042
